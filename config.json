@@ -1,6 +1,6 @@
 {
-  "title": "EasyLearn \u2022 Sample External JSON Quiz",
-  "subtitle": "Replace questions.json with your own bank",
+  "title": "Histology Quiz",
+  "subtitle": "Digestive system",
   "time_per_question": 90,
   "shuffle_questions": true,
   "shuffle_options": true,
