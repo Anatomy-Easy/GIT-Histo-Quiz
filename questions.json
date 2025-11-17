@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which major salivary gland produces purely serous secretion rich in amylase?",
+    "options": [
+      "Sublingual gland",
+      "Submandibular gland",
+      "Parotid gland",
+      "Minor salivary glands"
+    ],
+    "answer": "Parotid gland",
+    "explanation": "The parotid gland is composed of pure serous acini that secrete watery, amylase-rich saliva, initiating carbohydrate digestion."
+  },
+  {
+    "q": "Which component of saliva provides antimicrobial protection within the oral cavity?",
+    "options": [
+      "Mucin",
+      "Water",
+      "Amylase",
+      "Lysozyme"
+    ],
+    "answer": "Lysozyme",
+    "explanation": "Lysozyme hydrolyzes bacterial cell walls and is a key antimicrobial factor in saliva."
+  },
+  {
+    "q": "A 40-year-old patient develops severe dry mouth (xerostomia) after a viral infection. This condition most likely results from reduced secretion from which glands?",
+    "options": [
+      "Parotid glands only",
+      "Sublingual glands only",
+      "Submandibular glands only",
+      "All major salivary glands"
+    ],
+    "answer": "All major salivary glands",
+    "explanation": "Xerostomia often reflects global reduction in salivary output involving the major salivary glands rather than a single pair."
+  },
+  {
+    "q": "A 38-year-old man presents with painful swelling near both angles of the jaw and dry mouth following a viral illness. Which gland is most likely inflamed?",
+    "options": [
+      "Sublingual glands",
+      "Submandibular glands",
+      "Parotid glands",
+      "Minor buccal glands"
+    ],
+    "answer": "Parotid glands",
+    "explanation": "Mumps and similar viral infections commonly involve the parotid glands, which lie anteroinferior to the ear near the mandibular angle."
+  },
+  {
+    "q": "The exocrine portion of the pancreas that produces digestive enzymes is primarily composed of which structures?",
+    "options": [
+      "Mucous tubules",
+      "Serous acini",
+      "Islets of Langerhans",
+      "Interlobular ducts"
+    ],
+    "answer": "Serous acini",
+    "explanation": "Exocrine pancreatic secretion arises from serous acinar cells organized into acini that release enzymes into the duct system."
+  },
+  {
+    "q": "In the exocrine pancreas, which ducts directly drain the secretory acini before joining larger ducts?",
+    "options": [
+      "Interlobular ducts",
+      "Main pancreatic duct",
+      "Intercalated ducts",
+      "Common bile duct"
+    ],
+    "answer": "Intercalated ducts",
+    "explanation": "Each acinus is drained by a short intercalated duct that then empties into intralobular and interlobular ducts on the way to the main pancreatic duct."
+  },
+  {
+    "q": "In the classic hepatic lobule model, blood normally flows in which direction?",
+    "options": [
+      "Central vein to portal triads",
+      "Portal triads to central vein",
+      "Sinusoids to portal vein",
+      "Hepatic duct to hepatic artery"
+    ],
+    "answer": "Portal triads to central vein",
+    "explanation": "Blood from the portal vein and hepatic artery enters at the portal triads, flows through sinusoids, and drains into the central vein."
+  },
+  {
+    "q": "Which structure lies at the center of the classic (hepatic) lobule?",
+    "options": [
+      "Portal tract",
+      "Central vein",
+      "Bile duct",
+      "Hepatic artery branch"
+    ],
+    "answer": "Central vein",
+    "explanation": "The classic lobule is a roughly hexagonal unit centered on a central vein, with portal triads at its corners."
+  },
+  {
+    "q": "Which structure directly receives bile as it is secreted from hepatocytes?",
+    "options": [
+      "Bile ductule",
+      "Canal of Hering",
+      "Bile canaliculus",
+      "Common hepatic duct"
+    ],
+    "answer": "Bile canaliculus",
+    "explanation": "Hepatocytes secrete bile into bile canaliculi, tiny channels sealed by tight junctions between adjacent hepatocytes."
+  },
+  {
+    "q": "Which structure connects bile canaliculi to the bile ductules in the portal tract?",
+    "options": [
+      "Space of Disse",
+      "Canal of Hering",
+      "Central vein",
+      "Common bile duct"
+    ],
+    "answer": "Canal of Hering",
+    "explanation": "The canals of Hering are transitional channels that carry bile from canaliculi to bile ductules located in the portal tracts."
+  },
+  {
+    "q": "Which cell type in the liver serves as the primary storage site for vitamin A in the body?",
+    "options": [
+      "Kupffer cells",
+      "Hepatic stellate (Ito) cells",
+      "Sinusoidal endothelial cells",
+      "Hepatocytes"
+    ],
+    "answer": "Hepatic stellate (Ito) cells",
+    "explanation": "Hepatic stellate cells in the space of Disse store vitamin A in lipid droplets under normal physiological conditions."
+  },
+  {
+    "q": "A 55-year-old patient with chronic liver injury develops progressive fibrosis and architectural distortion. Which cells are primarily responsible for excess collagen deposition?",
+    "options": [
+      "Kupffer cells",
+      "Hepatocytes",
+      "Sinusoidal endothelial cells",
+      "Hepatic stellate (Ito) cells"
+    ],
+    "answer": "Hepatic stellate (Ito) cells",
+    "explanation": "When chronically activated, stellate cells transform into myofibroblast-like cells that synthesize large amounts of collagen, driving liver fibrosis and cirrhosis."
+  },
+  {
+    "q": "Which functional unit of the liver emphasizes bile drainage toward a single bile duct?",
+    "options": [
+      "Classic lobule",
+      "Hepatic acinus",
+      "Portal lobule",
+      "Sinusoidal unit"
+    ],
+    "answer": "Portal lobule",
+    "explanation": "The portal lobule is a triangular unit centered on a portal tract and includes all hepatocytes whose bile drains to that portal bile duct."
+  },
+  {
+    "q": "Which liver model is most useful for understanding gradients of oxygenation and metabolic activity from periportal to pericentral zones?",
+    "options": [
+      "Classic lobule",
+      "Portal lobule",
+      "Hepatic acinus",
+      "Portal tract triad"
+    ],
+    "answer": "Hepatic acinus",
+    "explanation": "The hepatic acinus is organized around blood flow from portal tracts to central veins and is divided into zones 1–3, reflecting gradients of oxygen and nutrients."
+  },
+  {
+    "q": "Rokitansky–Aschoff sinuses of the gallbladder are best described as which of the following?",
+    "options": [
+      "Dilated bile canaliculi between hepatocytes",
+      "Invaginations of mucosa into the muscular layer",
+      "Collections of macrophages within sinusoids",
+      "Outpouchings of pancreatic ducts"
+    ],
+    "answer": "Invaginations of mucosa into the muscular layer",
+    "explanation": "Rokitansky–Aschoff sinuses are deep invaginations of gallbladder mucosa that extend into the muscularis, especially in chronic cholecystitis."
+  },
+  {
+    "q": "A 47-year-old woman with recurrent right upper quadrant pain has gallstones lodged within Rokitansky–Aschoff sinuses. This finding is most strongly associated with which condition?",
+    "options": [
+      "Acute hepatitis",
+      "Chronic cholecystitis",
+      "Acute pancreatitis",
+      "Portal hypertension"
+    ],
+    "answer": "Chronic cholecystitis",
+    "explanation": "Rokitansky–Aschoff sinuses are typical in a chronically inflamed gallbladder and can act as sites of bile stasis and gallstone impaction, characteristic of chronic cholecystitis."
+  },
+  {
+    "q": "Which hormone primarily stimulates gallbladder contraction in response to a fatty meal?",
+    "options": [
+      "Secretin",
+      "Somatostatin",
+      "Cholecystokinin (CCK)",
+      "Gastrin"
+    ],
+    "answer": "Cholecystokinin (CCK)",
+    "explanation": "CCK released from enteroendocrine cells of the duodenum and jejunum triggers powerful gallbladder contraction and bile ejection."
+  },
+  {
+    "q": "Which epithelial type lines the gallbladder mucosa and is specialized for active transport of water and electrolytes rather than nutrient absorption?",
+    "options": [
+      "Stratified squamous epithelium",
+      "Simple columnar epithelium",
+      "Simple cuboidal epithelium",
+      "Pseudostratified ciliated epithelium"
+    ],
+    "answer": "Simple columnar epithelium",
+    "explanation": "The gallbladder mucosa is lined by simple columnar cells with short microvilli, specialized for fluid transport that concentrates bile."
+  },
+  {
+    "q": "Which statement best describes the muscularis externa of the gallbladder?",
+    "options": [
+      "It consists of distinct inner circular and outer longitudinal layers.",
+      "It is a thin layer of cardiac muscle fibers.",
+      "It contains a disorganized interwoven layer of smooth muscle fibers.",
+      "It is absent, replaced by skeletal muscle."
+    ],
+    "answer": "It contains a disorganized interwoven layer of smooth muscle fibers.",
+    "explanation": "The gallbladder muscularis is a disorganized network of smooth muscle fibers that allows strong, coordinated contraction for bile ejection rather than peristalsis."
+  },
+  {
+    "q": "Which autonomic input primarily promotes gallbladder contraction and bile ejection into the duodenum?",
+    "options": [
+      "Sympathetic stimulation via the celiac plexus",
+      "Parasympathetic stimulation via the vagus nerve",
+      "Somatic motor innervation via intercostal nerves",
+      "Enteric nervous system alone without autonomic input"
+    ],
+    "answer": "Parasympathetic stimulation via the vagus nerve",
+    "explanation": "Parasympathetic fibers from the vagus nerve release acetylcholine, stimulating smooth muscle contraction in the gallbladder and promoting bile ejection."
+  }
+]
